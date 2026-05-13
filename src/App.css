@@ -1,0 +1,52 @@
+.dashboard-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.dashboard-header h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem 0;
+  background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -1px;
+}
+
+.dashboard-header p {
+  font-size: 1.2rem;
+  color: #a0aec0;
+  margin: 0;
+  font-weight: 400;
+}
+
+.dashboard-main {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.sensor-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap; /* Allows wrapping on smaller screens while keeping flex row */
+}
+
+@media (max-width: 768px) {
+  .sensor-grid {
+    flex-direction: column;
+  }
+}
